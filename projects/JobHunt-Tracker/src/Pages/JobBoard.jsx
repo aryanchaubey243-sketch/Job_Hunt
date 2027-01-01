@@ -1,9 +1,9 @@
 import React from 'react'
-
+import Eachcopms from '../Components/JobBoardComps/Eachcopms'
 const JobBoard = () => {
   return (
-    <div>
-      
+    <div className='p-4'>
+      <Eachcopms/>
     </div>
   )
 }
