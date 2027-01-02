@@ -5,7 +5,7 @@ const Eachcopms = () => {
   const [isSaved, setIsSaved] = useState(false)
 
   return (
-    <div className="flex flex-col justify-between p-5 border border-black rounded-2xl bg-[#6f7785] text-black w-full max-w-sm">
+    <div className="flex flex-col justify-between p-5 border border-black rounded-2xl bg-[#6f7785] text-black w-80 h-65 ">
       
       {/* Top Row: Company Logo + Bookmark Button */}
       <div className="flex items-start justify-between mb-5">
